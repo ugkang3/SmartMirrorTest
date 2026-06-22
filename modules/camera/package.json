@@ -15,6 +15,6 @@
     "url": "git+https://github.com/alexyak/camera"
   },
   "dependencies": {
-    "nodemailer": "^8.0.5"
+    "nodemailer": "^9.0.1"
   }
 }
